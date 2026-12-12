@@ -16,6 +16,14 @@
 Clean, reproducible implementation for Paper 1. Every number reported in the
 paper must come from a file in `results/` produced by these scripts.
 
+## Results used in the paper
+
+| Folder | What it is |
+|---|---|
+| `results/zomato_10k_20261211_144159/` | **Final results reported in Paper 1** (10 runs, 9,582 test queries). Figures and tables are in its `paper/` subfolder. |
+| `results/zomato_10k_20261211_133326/` | 2-run quick test used to check the pipeline before the full run (not reported). |
+| `results/exhaustive_zomato_10k.csv` | Exhaustive enumeration of all 16,383 attribute-block subsets (global-optimum check). |
+
 ## Folder layout
 ```
 fscrs_v2/
