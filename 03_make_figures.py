@@ -1,8 +1,8 @@
-"""Publication figures, tables and significance tests from a results folder.
+r"""Publication figures, tables and significance tests from a results folder.
 
 Usage:
     python 03_make_figures.py                       # latest results folder
-    python 03_make_figures.py results\zomato_10k_20261211_140000
+    python 03_make_figures.py results/zomato_10k_20261211_140000
 
 Writes into <results folder>\paper\ :
     Fig_metrics.png/.pdf        nDCG@10, P@10, MAP@10, query time per method (mean +- SD)
