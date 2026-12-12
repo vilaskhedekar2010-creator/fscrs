@@ -1,0 +1,8 @@
+﻿,silhouette,silhouette,silhouette_non_noise,silhouette_non_noise,davies_bouldin,davies_bouldin,calinski_harabasz,calinski_harabasz,n_clusters,n_clusters,noise_fraction,noise_fraction,eps,eps,min_samples,min_samples,k,k
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+method,,,,,,,,,,,,,,,,,,
+DBSCAN-All,0.0176,0.0146,0.0187,0.0097,2.2114,0.2075,3.5924,2.0591,8.4,1.2649,0.0213,0.0294,0.34,0.0211,2.6,1.2649,,
+FSCRS (Fossa-DBSCAN),0.1076,0.0,0.6871,0.0064,1.0563,0.0,5.2319,0.0,759.0,0.0,0.3748,0.0,0.05,0.0,2.0,0.0,,
+GA-DBSCAN,0.1076,0.0,0.6888,0.0058,1.0563,0.0,5.2319,0.0,759.0,0.0,0.3748,0.0,0.05,0.0,2.0,0.0,,
+KMeans-All,0.1146,0.0031,,,2.9834,0.0893,37.4101,14.3467,50.0,27.0801,0.0,0.0,,,,,50.0,27.0801
+PSO-DBSCAN,0.1076,0.0,0.6857,0.0045,1.0563,0.0,5.2319,0.0,759.0,0.0,0.3748,0.0,0.05,0.0,2.0,0.0,,

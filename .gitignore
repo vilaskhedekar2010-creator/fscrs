@@ -1,0 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets are NOT redistributed (download from Kaggle, see data/README.md)
+data/*.csv
+data/*.json
+
+# Manuscript drafts stay private until publication
+paper1_manuscript/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

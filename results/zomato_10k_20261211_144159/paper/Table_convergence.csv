@@ -1,0 +1,4 @@
+﻿optimiser,mean,std,median,min,max,identical_final_subset_all_runs
+Fossa,193.6,76.5,159.5,119.0,321.0,True
+GA,202.5,89.3,193.5,83.0,369.0,True
+PSO,329.1,202.3,283.0,20.0,649.0,True

@@ -1,0 +1,4 @@
+test,statistic,p_value
+Friedman (NFE to best),7.400000000000006,0.02472352647033933
+Wilcoxon Fossa vs GA (NFE to best),26.5,0.943359375
+Wilcoxon Fossa vs PSO (NFE to best),6.0,0.02734375

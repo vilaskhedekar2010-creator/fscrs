@@ -1,0 +1,9 @@
+test,comparison,statistic,p_value,n,mean_diff,p_holm
+"Friedman (run-level nDCG@10, all methods)",all,69.12499999999999,2.2194777827816807e-12,10,,
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs FullScan-All,654327.0,0.0,9582,0.27079702303244463,0.0
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs BM25,705085.0,0.0,9582,0.31984559512597904,0.0
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs KMeans-All,578505.5,0.0,9582,0.27819472679274954,0.0
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs DBSCAN-All,618413.0,0.0,9582,0.2793032443623839,0.0
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs FullScan-Fossa,1933671.5,6.208220791107163e-195,9582,-0.015880270543486515,1.862466237332149e-194
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs GA-DBSCAN,,1.0,9582,0.0,1.0
+Wilcoxon signed-rank (per-query nDCG@10),FSCRS vs PSO-DBSCAN,,1.0,9582,0.0,1.0

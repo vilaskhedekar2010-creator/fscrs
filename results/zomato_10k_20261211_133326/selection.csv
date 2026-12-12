@@ -1,0 +1,7 @@
+run,optimiser,fitness,n_blocks,blocks,nfe,time_s
+0,Fossa,0.23713752337864466,2,location;cuisines,136,6.851912498474121
+0,GA,0.14251900775091988,3,location;cuisines;cost,136,8.09267544746399
+0,PSO,0.2242817224775042,4,location;cuisines;cost;listing_type,136,12.60005521774292
+1,Fossa,0.1368359432901655,3,location;cuisines;cost,136,7.508967161178589
+1,GA,0.1886262835775103,4,location;cuisines;cost;rating,136,8.328881978988647
+1,PSO,0.17682462351662773,4,location;cuisines;cost;dish_liked,136,13.025379419326782
