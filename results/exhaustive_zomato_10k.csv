@@ -1,0 +1,11 @@
+run,subsets_evaluated,global_best_fitness,global_best_blocks,second_best_fitness,second_best_blocks,time_s
+0,16383,0.14251900775091988,location;cuisines;cost,0.15928792374474662,location;cuisines;cost;book_table,2313.018311738968
+1,16383,0.1368359432901655,location;cuisines;cost,0.1496291698728289,location;cuisines;cost;book_table,1535.8099958896637
+2,16383,0.12974561316626412,location;cuisines;cost,0.15180766003472465,location;cuisines;cost;book_table,1033.179524898529
+3,16383,0.13515932423727853,location;cuisines;cost,0.14642953293664115,location;cuisines;cost;book_table,1074.4752559661865
+4,16383,0.12365592581885201,location;cuisines;cost,0.1322646679197039,location;cuisines;cost;book_table,4984.6656358242035
+5,16383,0.12404186589377267,location;cuisines;cost,0.1335282267842974,location;cuisines;cost;book_table,1124.844929933548
+6,16383,0.13404978377478463,location;cuisines;cost,0.1481098474775042,location;cuisines;cost;book_table,1092.6710216999054
+7,16383,0.11154634816305978,location;cuisines;cost,0.1309550942693438,location;cuisines;cost;book_table,1114.0225558280945
+8,16383,0.13421196801321847,location;cuisines;cost,0.15308945792061943,location;cuisines;cost;book_table,1160.8161046504974
+9,16383,0.1281265125955854,location;cuisines;cost,0.1479967178617205,location;cuisines;cost;book_table,969.3398582935333
