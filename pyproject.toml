@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fscrs"
+version = "1.0.0"
+description = "Attribute selection and DBSCAN cluster indexing for query-by-example retrieval over MongoDB document collections"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE.txt"}
+authors = [
+    {name = "Vilas Khedekar", email = "vilaskhedekar2010@gmail.com"},
+    {name = "Nitin More"},
+]
+keywords = ["MongoDB", "similarity retrieval", "feature selection", "Fossa optimization algorithm", "DBSCAN"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Database",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "pymongo",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+fscrs = "fscrs.cli:main"
+
+[project.urls]
+Repository = "https://github.com/vilaskhedekar2010-creator/fscrs"
+
+[tool.setuptools.packages.find]
+where = ["src"]

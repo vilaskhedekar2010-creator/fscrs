@@ -1,11 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated paper."
-title: "FSCRS: Fossa-Optimised Attribute Selection and Density-Based Cluster Indexing for Efficient Pattern Retrieval in NoSQL Document Databases"
+message: "If you use this software, please cite it as below."
+type: software
+title: "FSCRS: Fossa-optimised Spatial Clustering Retrieval System"
 abstract: >-
-  Code and experimental results for Paper 1 of the PhD research of Vilas Baburao Khedekar
-  (MIT Art, Design and Technology University, Pune; guide: Dr. Nitin More), thesis title
-  "A Clustering Algorithm for Pattern Retrieval Leveraging Machine Learning and Not Only
-  Structured Query Language for Redundancy Reduction".
+  Python package for attribute selection (Fossa, genetic algorithm, binary PSO) and
+  density-based (DBSCAN) cluster indexing for query-by-example retrieval over MongoDB
+  document collections, with a seeded evaluation workflow. Part of the PhD research of
+  Vilas Baburao Khedekar (MIT Art, Design and Technology University, Pune; guide:
+  Dr. Nitin More).
 authors:
   - family-names: Khedekar
     given-names: Vilas Baburao
@@ -14,15 +16,13 @@ authors:
   - family-names: More
     given-names: Nitin
     affiliation: "MIT Art, Design and Technology University, Pune, India"
+repository-code: "https://github.com/vilaskhedekar2010-creator/fscrs"
 keywords:
-  - PhD research
-  - NoSQL
   - MongoDB
-  - pattern retrieval
+  - NoSQL
+  - similarity retrieval
   - feature selection
   - Fossa optimization algorithm
   - DBSCAN
-  - redundancy reduction
 version: "1.0.0"
-date-released: 2026-12-12
 license: MIT

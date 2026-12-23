@@ -1,7 +1,7 @@
 """Retrieval metrics at cut-off k (per query)."""
 import numpy as np
 
-import config
+from fscrs import config
 
 
 def per_query(ranked, grade_row, k=config.TOP_K):

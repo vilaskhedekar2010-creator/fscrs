@@ -1,0 +1,4 @@
+run,optimiser,fitness,n_blocks,blocks,nfe,time_s
+0,Fossa,0.14251900775091988,3,location;cuisines;cost,2020,10.955015420913696
+0,GA,0.14251900775091988,3,location;cuisines;cost,2020,18.22529172897339
+0,PSO,0.14251900775091988,3,location;cuisines;cost,2020,47.87008047103882

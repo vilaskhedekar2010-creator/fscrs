@@ -1,0 +1,24 @@
+{
+  "raw_rows": 10646,
+  "after_malformed_removed": 10044,
+  "after_missing_key_fields": 10034,
+  "unique_restaurants": 5976,
+  "rate_imputed": 1306,
+  "source": "mongodb",
+  "block_dims": {
+    "location": 72,
+    "city_area": 8,
+    "rest_type": 24,
+    "cuisines": 98,
+    "cost": 2,
+    "rating": 2,
+    "votes": 2,
+    "online_order": 2,
+    "book_table": 2,
+    "listing_type": 7,
+    "dish_liked": 300,
+    "name": 300,
+    "address": 300,
+    "phone": 300
+  }
+}

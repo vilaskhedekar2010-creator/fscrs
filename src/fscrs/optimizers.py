@@ -13,7 +13,7 @@ a binary block mask with threshold 0.5.
 """
 import numpy as np
 
-import config
+from fscrs import config
 from fscrs.metrics import ndcg_batch
 
 

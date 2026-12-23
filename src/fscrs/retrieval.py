@@ -11,7 +11,7 @@ from sklearn.cluster import DBSCAN, KMeans
 from sklearn.metrics import silhouette_score, davies_bouldin_score, calinski_harabasz_score
 from sklearn.preprocessing import normalize
 
-import config
+from fscrs import config
 
 
 def _topk(scores, exclude, k):

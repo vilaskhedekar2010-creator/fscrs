@@ -1,7 +1,7 @@
 """MongoDB helpers: raw restaurant collection and the cluster database (CDB)."""
 import datetime as dt
 
-import config
+from fscrs import config
 
 
 def _db(timeout_ms=1500):

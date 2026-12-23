@@ -15,3 +15,13 @@ paper1_manuscript/
 Thumbs.db
 .idea/
 .vscode/
+
+# Local backup of the Paper 1 code (the same state is tagged as paper1-submission in git)
+archive/
+
+# Build and test output
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+products.csv
