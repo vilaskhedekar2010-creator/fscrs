@@ -1,5 +1,7 @@
 # FSCRS – Fossa-optimised Spatial Clustering Retrieval System
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25561584.svg)](https://doi.org/10.5281/zenodo.25561584)
+
 FSCRS is a Python package for **"find records like this one"** retrieval over document
 collections stored in MongoDB. It
 
@@ -137,5 +139,5 @@ pytest -q
 
 ## Citation and licence
 
-Please cite the software using [`CITATION.cff`](CITATION.cff). Released under the MIT licence
+Please cite the software using [`CITATION.cff`](CITATION.cff). Version 1.0.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.25561584. Released under the MIT licence
 ([`LICENSE.txt`](LICENSE.txt)).
